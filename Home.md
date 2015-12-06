@@ -1,6 +1,9 @@
 Welcome to Frodo Library WIKI!
 =========================
 
+[![Hex.pm](https://img.shields.io/hexpm/l/plug.svg)](http://www.apache.org/licenses/LICENSE-2.0) [![Platform](https://img.shields.io/badge/platform-android-green.svg)](http://developer.android.com/index.html)
+[![Download](https://api.bintray.com/packages/android10/maven/frodo-plugin/images/download.svg) ](https://bintray.com/android10/maven/frodo-plugin/_latestVersion)
+
 ```Frodo``` is an android library mainly used for logging [RxJava](https://github.com/ReactiveX/RxJava) [Observables](http://reactivex.io/documentation/observable.html) and [Subscribers](http://reactivex.io/RxJava/javadoc/rx/Subscriber.html) outputs on the android logcat.
 It generates and weaves code based on annotations only on ```debug``` versions of the application where the plugin is applied, for instance, it is safe to persist any ```Frodo``` annotation in the codebase.
 
@@ -8,9 +11,9 @@ It generates and weaves code based on annotations only on ```debug``` versions o
 Main Features
 -----------------
 
-- **@RxLogObservable:** Annotated methods which return ```rx.Observables``` will print debug information when an ```rx.Subscriber``` subscribes to it. **_For usage, samples and more options_**, refer to @RxLogObservable wiki page.
+- **@RxLogObservable:** Annotated methods which return ```rx.Observables``` will print debug information when an ```rx.Subscriber``` subscribes to it. **_For usage, samples and more options_**, refer to [@RxLogObservable wiki page](https://github.com/android10/frodo/wiki/@RxLogObservable).
 
-- **@RxLogSubscriber:** Annotated classes which are of type ```rx.Subscriber``` will print debug information when receiving items from an ```rx.Observable```. **_For usage and examples_**, refer to @RxLogSubscriber wiki page.
+- **@RxLogSubscriber:** Annotated classes which are of type ```rx.Subscriber``` will print debug information when receiving items from an ```rx.Observable```. **_For usage and examples_**, refer to [@RxLogSubscriber wiki page](https://github.com/android10/frodo/wiki/@RxLogSubscriber).
 
 <br>
 Using Frodo
